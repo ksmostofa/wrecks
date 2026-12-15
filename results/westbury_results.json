@@ -1,0 +1,137 @@
+{
+ "gsi371": {
+  "lat": 51.32752,
+  "lon": -9.44316,
+  "length_m": 100.0,
+  "width_m": 20.0,
+  "depth_m": 71.83,
+  "survey": "CV14_03",
+  "name": "",
+  "image": "https://gsi.geodata.gov.ie/downloads/Marine/Data/Shipwrecks/Image/UNKNOWN_GSI371_50cm_600.jpg"
+ },
+ "registered_length_m": 97.57,
+ "length_ratio": 1.025,
+ "declination_deg": -19.22,
+ "distance_km_fix_to_gsi371": {
+  "UKHO filing 51 17.0N 09 28.0W": 5.18,
+  "uboat.net / clydeships 51 18N 09 22W": 6.13,
+  "8 miles SE of Fastnet (true, nautical)": 3.68,
+  "8 miles SE of Fastnet (true, statute)": 3.03,
+  "8 miles SE of Fastnet (magnetic, nautical)": 2.25,
+  "8 miles SE of Fastnet (magnetic, statute)": 1.34,
+  "8 miles SSE of Fastnet (true, nautical)": 8.75,
+  "8 miles SSE of Fastnet (true, statute)": 7.99,
+  "8 miles SSE of Fastnet (magnetic, nautical)": 4.39,
+  "8 miles SSE of Fastnet (magnetic, statute)": 3.76
+ },
+ "nearest_size_compatible_unnamed_km": {
+  "UKHO filing 51 17.0N 09 28.0W": 5.18,
+  "uboat.net / clydeships 51 18N 09 22W": 6.13,
+  "8 miles SE of Fastnet (true, nautical)": 3.68,
+  "8 miles SE of Fastnet (true, statute)": 3.03,
+  "8 miles SE of Fastnet (magnetic, nautical)": 2.25,
+  "8 miles SE of Fastnet (magnetic, statute)": 1.34,
+  "8 miles SSE of Fastnet (true, nautical)": 8.75,
+  "8 miles SSE of Fastnet (true, statute)": 7.99,
+  "8 miles SSE of Fastnet (magnetic, nautical)": 4.39,
+  "8 miles SSE of Fastnet (magnetic, statute)": 3.76
+ },
+ "distance_km_fix_to_named_neighbours": {
+  "UKHO filing 51 17.0N 09 28.0W": {
+   "SS Hazelside": 4.63,
+   "SS Batoum": 4.52
+  },
+  "uboat.net / clydeships 51 18N 09 22W": {
+   "SS Hazelside": 2.57,
+   "SS Batoum": 11.68
+  },
+  "8 miles SE of Fastnet (true, nautical)": {
+   "SS Hazelside": 3.55,
+   "SS Batoum": 5.74
+  },
+  "8 miles SE of Fastnet (true, statute)": {
+   "SS Hazelside": 5.17,
+   "SS Batoum": 5.15
+  },
+  "8 miles SE of Fastnet (magnetic, nautical)": {
+   "SS Hazelside": 4.32,
+   "SS Batoum": 10.15
+  },
+  "8 miles SE of Fastnet (magnetic, statute)": {
+   "SS Hazelside": 5.66,
+   "SS Batoum": 9.35
+  },
+  "8 miles SSE of Fastnet (true, nautical)": {
+   "SS Hazelside": 8.86,
+   "SS Batoum": 1.6
+  },
+  "8 miles SSE of Fastnet (true, statute)": {
+   "SS Hazelside": 9.17,
+   "SS Batoum": 0.35
+  },
+  "8 miles SSE of Fastnet (magnetic, nautical)": {
+   "SS Hazelside": 4.17,
+   "SS Batoum": 4.99
+  },
+  "8 miles SSE of Fastnet (magnetic, statute)": {
+   "SS Hazelside": 5.56,
+   "SS Batoum": 4.42
+  }
+ },
+ "ukho": {
+  "11338": {
+   "name": "HAZELSIDE",
+   "status": "",
+   "details": "H95/39 15.1.41 POSN 511700N, 092200W. (WEST APPS LIST). SAME POSN IN TRADE DIV LIST. (AUBD W1123/119). H3526/44 15.11.44 PLYMOUTH LIST 15.11.44 INCLUDES THIS POSN BUT UNNUMBERED. 11.8.78 INS AS WK USC PA 64MTRS. NC 2424. RSDRA2026000218970 15.6.2026 EXAM'D IN M/B DATASET 2014. LOCATED IN 5117.568N, 0924.108W (WGD). LEAST M/B DEPTH 76.17MTRS IN GEN DEPTH 86MTRS. DEEPER THAN CHARTED. HEIGHT 9.7MTRS,"
+  },
+  "11337": {
+   "name": "BATOUM",
+   "status": "",
+   "details": "SUNK 6 MILES S OF FASTNET. (WW1SL). POSN 5116.5N, 0933.0W FOR FILING ONLY. RSDRA2026000218970 15.6.2026 EXAM'D IN M/B DATASET 2014. LOCATED IN 5116.758N, 0931.884W (WGS 84). LEAST M/B DEPTH 86.98MTRS IN GEN DEPTH 92MTRS. HEIGHT 5MTRS, LENGTH 95MTRS, WIDTH 17MTRS ORIENT 030/210 DEGREES. FULLY SURVEYED, WCI.(RV CELTIC VOYAGER, H525.2(LITE) CV14_03, GEOLOGICAL SURVEY OF IRELAND 16.09.2014). AMEND NDW"
+  },
+  "11339": {
+   "name": "WESTBURY",
+   "status": "dead",
+   "details": "SUNK 8 MILES SE OF FASTNET. (LL WW2 LOSSES). POSN 5117.0N, 0928.0W FOR FILING ONLY. RSDRA2026000218970 17.6.2026 WRECK NOT LOCATED IN M/B DATASET 2014. (RV CELTIC VOYAGER, H525.2(LITE) CV14_03, GEOLOGICAL SURVEY OF IRELAND 16.09.2014). AMEND DEAD."
+  },
+  "108083": {
+   "name": "",
+   "status": "",
+   "details": "RSDRA2026000218970 15.6.2026 NEW WRECK FOUND 2014. LOCATED IN 5119.634N, 0926.588W (WGD) LEAST M/B DEPTH 69.14 MTRS IN GEN DEPTH 79MTRS. HEIGHT 10MTRS, LENGTH 100MTRS, WIDTH 24MTRS ORIENTATION 173/353 DEGREES. FULLY SURVEYED, WCI.(RV CELTIC VOYAGER, H525.2(LITE) CV14_03, GEOLOGICAL SURVEY OF IRELAND 16.09.2014). INSERT NDW 69MTRS."
+  }
+ },
+ "displacement_null": {
+  "size 0.72-1.25 (tonnage-era window) | best single fix": {
+   "observed_km": 1.34,
+   "p": 0.129,
+   "trials": 4000
+  },
+  "size 0.72-1.25 (tonnage-era window) | all eight bearing readings (SE+SSE)": {
+   "observed_km": 8.75,
+   "p": 0.2255,
+   "trials": 4000
+  },
+  "size 0.72-1.25 (tonnage-era window) | four SSE readings only (official wording)": {
+   "observed_km": 8.75,
+   "p": 0.4195,
+   "trials": 4000
+  },
+  "size within +-0.025 of registered length | best single fix": {
+   "observed_km": 1.34,
+   "p": 0.0202,
+   "trials": 4000
+  },
+  "size within +-0.025 of registered length | all eight bearing readings (SE+SSE)": {
+   "observed_km": 8.75,
+   "p": 0.0378,
+   "trials": 4000
+  },
+  "size within +-0.025 of registered length | four SSE readings only (official wording)": {
+   "observed_km": 8.75,
+   "p": 0.1058,
+   "trials": 4000
+  }
+ },
+ "bonferroni_note": "6 statistics tested; multiply p by 6 for a family-wise bound",
+ "look_elsewhere_note": "Westbury was found among 43 UKHO records amended 'not located in multibeam' by INFOMAR; ~43 x p expected chance hits at this level"
+}
